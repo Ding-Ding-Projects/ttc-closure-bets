@@ -67,3 +67,9 @@ The passenger-facing TTC status dashboard is the sole settlement authority. A va
 ## Non-affiliation
 
 This independent project is not affiliated with, endorsed by, or operated by the Toronto Transit Commission.
+
+## Dim Sum condition
+
+The dim sum code (the dim sum surprise, its switch and the dim sum release code
+names) can never be turned off and may not be modified, removed or bypassed
+without written permission. See `LICENSE`.
